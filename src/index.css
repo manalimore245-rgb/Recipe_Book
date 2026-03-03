@@ -1,0 +1,119 @@
+body {
+  background-color: #f4f4f1;
+  font-family: 'Segoe UI', sans-serif;
+  color: #221516;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar-custom {
+  background: linear-gradient(135deg, #3b0510, #221516);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: 600;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+.navbar-custom .nav-link {
+  color: #f4f4f1 !important;
+  position: relative;
+  font-weight: 500;
+}
+
+.navbar-custom .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #e1dbd7;
+  transition: width 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover::after {
+  width: 100%;
+}
+
+.btn-custom {
+  background: linear-gradient(135deg, #3b0510, #221516);
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.btn-custom:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(59, 5, 16, 0.4);
+}
+
+.card-custom {
+  background: #ffffff;
+  border-radius: 20px;
+  border: none;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-custom::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  top: 0;
+  left: 0;
+  background: linear-gradient(90deg, #3b0510, #e1dbd7);
+}
+
+.card-custom:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #e1dbd7;
+}
+
+.form-control:focus {
+  border-color: #3b0510;
+  box-shadow: 0 0 8px rgba(59, 5, 16, 0.2);
+}
+
+h2,
+h3,
+h4 {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.section {
+  padding: 60px 0;
+}
+
+.btn-primary-custom {
+  background: #ffffff;
+  color: #3b0510;
+  border-radius: 25px;
+  border: none;
+  padding: 6px 18px;
+  font-weight: 500;
+}
+
+.btn-primary-custom:hover {
+  background: #e1dbd7;
+  color: #221516;
+}

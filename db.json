@@ -1,0 +1,32 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Classic Pasta",
+      "ingredients": "Pasta, Tomato Sauce, Olive Oil",
+      "category": "Italian",
+      "date": "2026-02-22"
+    },
+    {
+      "id": "a2c9",
+      "title": "Maggie",
+      "ingredients": "Maggie packet, vegies, oil",
+      "category": "Indian",
+      "date": "2026-03-03"
+    },
+    {
+      "id": "e7f2",
+      "title": "pizza",
+      "ingredients": "jhgfyu",
+      "category": "indian",
+      "date": "2026-03-03"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@gmail.com",
+      "password": "1234"
+    }
+  ]
+}
